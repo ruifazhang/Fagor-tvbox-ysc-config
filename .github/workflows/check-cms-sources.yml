@@ -1,6 +1,10 @@
 name: Check CMS Source Availability
 
 on:
+  push:
+    paths:
+      - 'scripts/check_cms_sources.py'
+      - '.github/workflows/check-cms-sources.yml'
   workflow_dispatch:
   schedule:
     - cron: "20 3 * * *"
