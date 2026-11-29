@@ -1,0 +1,389 @@
+{
+  "checkedAtUtc": "2026-11-29T22:23:46.591226+00:00",
+  "total": 38,
+  "available": 28,
+  "unavailable": 10,
+  "policy": "diagnostic_only_never_removes_sources",
+  "results": [
+    {
+      "name": "🚄索尼影视",
+      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "status": "ok",
+      "latencyMs": 215,
+      "httpStatus": 200,
+      "classCount": 61,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "👒┃小胡┃资源┃",
+      "api": "http://c.小胡.icu/api.php/provide/vod/",
+      "status": "error",
+      "latencyMs": 7,
+      "httpStatus": null,
+      "classCount": 0,
+      "videoCount": 0,
+      "error": "UnicodeEncodeError: 'latin-1' codec can't encode characters in position 2-3: ordinal not in range(256)"
+    },
+    {
+      "name": "🐉┃索尼┃高清",
+      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "status": "ok",
+      "latencyMs": 215,
+      "httpStatus": 200,
+      "classCount": 61,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🕹️淘片┃采集",
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "status": "ok",
+      "latencyMs": 339,
+      "httpStatus": 200,
+      "classCount": 30,
+      "videoCount": 30,
+      "error": null
+    },
+    {
+      "name": "🥗┃非凡┃资源",
+      "api": "http://ffzy1.tv/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 131,
+      "httpStatus": 200,
+      "classCount": 31,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🥑┃量子┃资源",
+      "api": "https://lzizy1.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 457,
+      "httpStatus": 200,
+      "classCount": 40,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🦁┃四九┃资源",
+      "api": "https://49zy1.com/api.php/provide/vod/?ac=list",
+      "status": "error",
+      "latencyMs": 30,
+      "httpStatus": null,
+      "classCount": 0,
+      "videoCount": 0,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "🛰️飞速┃采集",
+      "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
+      "status": "error",
+      "latencyMs": 39,
+      "httpStatus": null,
+      "classCount": 0,
+      "videoCount": 0,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "🐯┃奇虎┃采集",
+      "api": "https://caiji.qhzyapi.com/api.php/provide/vod/",
+      "status": "error",
+      "latencyMs": 25,
+      "httpStatus": null,
+      "classCount": 0,
+      "videoCount": 0,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "⛱┃可可┃采集",
+      "api": "https://kekezy1.com/api.php/provide/vod/?ac=list",
+      "status": "error",
+      "latencyMs": 24,
+      "httpStatus": null,
+      "classCount": 0,
+      "videoCount": 0,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "🐯虎牙采集",
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "status": "ok",
+      "latencyMs": 150,
+      "httpStatus": 200,
+      "classCount": 44,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🦊火狐采集",
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 244,
+      "httpStatus": 200,
+      "classCount": 48,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🌪️暴风影音",
+      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 388,
+      "httpStatus": 200,
+      "classCount": 49,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🎏百度┃采集",
+      "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list",
+      "status": "error",
+      "latencyMs": 82,
+      "httpStatus": 403,
+      "classCount": 0,
+      "videoCount": 0,
+      "error": "http_error"
+    },
+    {
+      "name": "影视 | 电影天堂",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "status": "ok",
+      "latencyMs": 294,
+      "httpStatus": 200,
+      "classCount": 32,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "影视 | 天涯",
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "status": "ok",
+      "latencyMs": 181,
+      "httpStatus": 200,
+      "classCount": 39,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "影视 | 量子[直连]",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 1328,
+      "httpStatus": 200,
+      "classCount": 40,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "影视 | 非凡[直连]",
+      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 105,
+      "httpStatus": 200,
+      "classCount": 31,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "影视 | 极速[直连]",
+      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+      "status": "ok",
+      "latencyMs": 127,
+      "httpStatus": 200,
+      "classCount": 48,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "影视 | 建安",
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "status": "ok",
+      "latencyMs": 334,
+      "httpStatus": 200,
+      "classCount": 21,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "影视 | 率率[直连]",
+      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "status": "ok",
+      "latencyMs": 44,
+      "httpStatus": 200,
+      "classCount": 61,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "百度",
+      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+      "status": "error",
+      "latencyMs": 35,
+      "httpStatus": 403,
+      "classCount": 0,
+      "videoCount": 0,
+      "error": "http_error"
+    },
+    {
+      "name": "影视 | 暴風[直连]",
+      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "status": "ok",
+      "latencyMs": 365,
+      "httpStatus": 200,
+      "classCount": 49,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "️天堂┃采集",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
+      "status": "ok",
+      "latencyMs": 685,
+      "httpStatus": 200,
+      "classCount": 32,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "量子资源(切)",
+      "api": "http://cj.lziapi.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 967,
+      "httpStatus": 200,
+      "classCount": 40,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "红牛资源(切)",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 78,
+      "httpStatus": 200,
+      "classCount": 44,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "闪电资源(切)",
+      "api": "http://sdzyapi.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 226,
+      "httpStatus": 200,
+      "classCount": 59,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "光速资源(切)",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 113,
+      "httpStatus": 200,
+      "classCount": 44,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "新浪资源(切)",
+      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 524,
+      "httpStatus": 200,
+      "classCount": 48,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🔥┃小胡┃4K",
+      "api": "http://xh1.xn--yetu07f.icu/api.php/provide/vod/",
+      "status": "error",
+      "latencyMs": 26,
+      "httpStatus": null,
+      "classCount": 0,
+      "videoCount": 0,
+      "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "name": "🧡┃初恋┃官源",
+      "api": "https://video.adminqt.cn/api.php/provide/vod/",
+      "status": "error",
+      "latencyMs": 743,
+      "httpStatus": null,
+      "classCount": 0,
+      "videoCount": 0,
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+    },
+    {
+      "name": "🐻┃熊掌┃高清",
+      "api": "https://xzcjz.com/api.php/provide/vod",
+      "status": "error",
+      "latencyMs": 89,
+      "httpStatus": null,
+      "classCount": 0,
+      "videoCount": 0,
+      "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>"
+    },
+    {
+      "name": "🐓┃爱坤┃资源",
+      "api": "https://ikunzyapi.com/api.php/provide/vod",
+      "status": "ok",
+      "latencyMs": 151,
+      "httpStatus": 200,
+      "classCount": 53,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🎥┃豪华┃资源",
+      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
+      "status": "ok",
+      "latencyMs": 43,
+      "httpStatus": 200,
+      "classCount": 48,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🎥┃红牛┃资源",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 32,
+      "httpStatus": 200,
+      "classCount": 44,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🎥┃光速┃资源",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 42,
+      "httpStatus": 200,
+      "classCount": 44,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🎥┃量子┃资源",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 763,
+      "httpStatus": 200,
+      "classCount": 40,
+      "videoCount": 20,
+      "error": null
+    },
+    {
+      "name": "🎥┃索尼┃资源",
+      "api": "https://suoniapi.com/api.php/provide/vod/",
+      "status": "ok",
+      "latencyMs": 42,
+      "httpStatus": 200,
+      "classCount": 61,
+      "videoCount": 20,
+      "error": null
+    }
+  ]
+}
