@@ -19,10 +19,20 @@ WORKERS = 8
 
 def build_list_url(api):
     parts = urllib.parse.urlsplit(api.strip())
+    hostname = parts.hostname or ""
+    try:
+        hostname = hostname.encode("idna").decode("ascii")
+    except UnicodeError:
+        pass
+    if ":" in hostname and not hostname.startswith("["):
+        hostname = "[" + hostname + "]"
+    netloc = hostname
+    if parts.port:
+        netloc += ":" + str(parts.port)
     query = urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
     query = [(k, v) for k, v in query if k.lower() not in ("ac", "pg")]
     query.extend([("ac", "list"), ("pg", "1")])
-    return urllib.parse.urlunsplit((parts.scheme, parts.netloc, parts.path,
+    return urllib.parse.urlunsplit((parts.scheme, netloc, parts.path,
                                     urllib.parse.urlencode(query), parts.fragment))
 
 
