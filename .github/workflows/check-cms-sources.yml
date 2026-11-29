@@ -1,0 +1,24 @@
+name: Check CMS Source Availability
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 3 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check candidate CMS endpoints
+        run: python3 scripts/check_cms_sources.py
+      - name: Commit diagnostic report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/cms-source-status.json
+          git commit -m "chore: update CMS source availability report" || echo "No report changes"
+          git push
