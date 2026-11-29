@@ -13,7 +13,7 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.util.ArrayList;
 import java.util.HashMap;
-import java.util.List;
+import java.util.List;\nimport java.util.concurrent.Callable;\nimport java.util.concurrent.ExecutorService;\nimport java.util.concurrent.Executors;\nimport java.util.concurrent.Future;\nimport java.util.concurrent.TimeUnit;
 
 /**
  * Fagor CMS aggregator. Original implementation for Fagor's curated TVBox config.
@@ -44,22 +44,33 @@ public class Fagor extends Spider {
 
     @Override public String homeContent(boolean filter) throws Exception {
         JSONArray classes=new JSONArray(), list=new JSONArray();
-        for (int i=0;i<sources.size();i++) {
-            Source s=sources.get(i);
-            try {
-                JSONObject data=new JSONObject(get(action(s.api,"ac=list&pg=1")));
-                JSONArray cls=data.optJSONArray("class");
-                if (cls!=null) for(int j=0;j<cls.length();j++) {
-                    JSONObject c=cls.optJSONObject(j); if(c==null) continue;
-                    JSONObject n=new JSONObject();
-                    String tid=c.optString("type_id",c.optString("type_id_1",""));
-                    n.put("type_id",i+"|"+tid);
-                    n.put("type_name",s.name+" · "+c.optString("type_name","分类"));
-                    classes.put(n);
-                }
-                appendVideos(list,data.optJSONArray("list"),i,s.name);
-            } catch(Exception ignored) { }
-        }
+        ExecutorService pool=Executors.newFixedThreadPool(8);
+        try {
+            List<Callable<JSONObject>> tasks=new ArrayList<>();
+            for(int i=0;i<sources.size();i++) {
+                final int index=i;
+                tasks.add(() -> new JSONObject(get(action(sources.get(index).api,"ac=list&pg=1"))));
+            }
+            List<Future<JSONObject>> results=pool.invokeAll(tasks,15,TimeUnit.SECONDS);
+            for(int i=0;i<results.size();i++) {
+                Future<JSONObject> future=results.get(i);
+                if(future.isCancelled()) continue;
+                try {
+                    JSONObject data=future.get();
+                    Source s=sources.get(i);
+                    JSONArray cls=data.optJSONArray("class");
+                    if(cls!=null) for(int j=0;j<cls.length();j++) {
+                        JSONObject item=cls.optJSONObject(j); if(item==null) continue;
+                        JSONObject n=new JSONObject();
+                        String tid=item.optString("type_id",item.optString("type_id_1",""));
+                        n.put("type_id",i+"|"+tid);
+                        n.put("type_name",s.name+" · "+item.optString("type_name","分类"));
+                        classes.put(n);
+                    }
+                    appendVideos(list,data.optJSONArray("list"),i,s.name);
+                } catch(Exception ignored) { }
+            }
+        } finally { pool.shutdownNow(); }
         return new JSONObject().put("class",classes).put("list",list).toString();
     }
 
