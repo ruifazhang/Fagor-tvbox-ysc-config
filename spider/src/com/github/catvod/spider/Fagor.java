@@ -112,11 +112,25 @@ public class Fagor extends Spider {
 
     @Override public String searchContent(String key,boolean quick,String pg) throws Exception {
         JSONArray out=new JSONArray();
-        for(int i=0;i<sources.size();i++) try {
-            Source s=sources.get(i);
-            JSONObject data=new JSONObject(get(action(s.api,"ac=list&wd="+enc(key)+"&pg="+enc(pg==null?"1":pg))));
-            appendVideos(out,data.optJSONArray("list"),i,s.name);
-        } catch(Exception ignored) { }
+        if(TextUtils.isEmpty(key)) return new JSONObject().put("list",out).toString();
+        ExecutorService pool=Executors.newFixedThreadPool(8);
+        try {
+            List<Callable<JSONObject>> tasks=new ArrayList<>();
+            for(int i=0;i<sources.size();i++) {
+                final int index=i;
+                tasks.add(() -> new JSONObject(get(action(sources.get(index).api,
+                    "ac=list&wd="+enc(key)+"&pg="+enc(pg==null?"1":pg)))));
+            }
+            List<Future<JSONObject>> results=pool.invokeAll(tasks,15,TimeUnit.SECONDS);
+            for(int i=0;i<results.size();i++) {
+                Future<JSONObject> future=results.get(i);
+                if(future.isCancelled()) continue;
+                try {
+                    JSONObject data=future.get();
+                    appendVideos(out,data.optJSONArray("list"),i,sources.get(i).name);
+                } catch(Exception ignored) { }
+            }
+        } finally { pool.shutdownNow(); }
         return new JSONObject().put("list",out).toString();
     }
 
