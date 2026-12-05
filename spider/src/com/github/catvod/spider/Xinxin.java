@@ -149,9 +149,21 @@ public class Xinxin extends Spider {
                         String name=v.optString("vod_name","").trim();
                         if(!normalize(name).equals(normalize(p.title))) continue;
                         int duration=durationSeconds(v);
+                        JSONObject full=v;
+                        if(duration<0) {
+                            try {
+                                JSONObject detail=new JSONObject(get(action(sources.get(i).api,
+                                    "ac=detail&ids="+enc(v.optString("vod_id","")))));
+                                JSONArray details=detail.optJSONArray("list");
+                                if(details!=null && details.length()>0) {
+                                    JSONObject candidate=details.optJSONObject(0);
+                                    if(candidate!=null) { full=candidate; duration=durationSeconds(candidate); }
+                                }
+                            } catch(Exception ignored) { }
+                        }
                         if(duration<MIN_DURATION) continue;
                         String sourceId=i+"|"+v.optString("vod_id","");
-                        JSONObject n=new JSONObject(v.toString());
+                        JSONObject n=new JSONObject(full.toString());
                         n.put("vod_id",sourceId);
                         n.put("vod_name",p.title);
                         n.put("vod_remarks",durationLabel(duration));
