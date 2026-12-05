@@ -1,0 +1,18 @@
+{
+  "spider": "https://img2.gelonghui.com/library/3f9b9-de4a5d2c-7fea-4d70-8a85-79be6c379621.png;md5;3f9b9cac793a3e9b818131c8a7208800",
+  "warningText": "馨馨精选独立测试入口。仅收录白名单节目，时长不足5分钟或时长未知的内容自动排除。",
+  "sites": [
+    {
+      "key": "Xinxin-Child",
+      "name": "🌱 馨馨精选",
+      "type": 3,
+      "api": "csp_Xinxin",
+      "jar": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/spider/fagor-spider.jar",
+      "ext": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/baby/xinxin-catalog.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 60
+    }
+  ]
+}
