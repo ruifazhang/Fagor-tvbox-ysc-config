@@ -14,6 +14,10 @@ import java.io.InputStreamReader;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
+import java.util.LinkedHashMap;
+import java.util.HashSet;
+import java.util.Set;
 import java.util.concurrent.Callable;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -30,6 +34,8 @@ public class Fagor extends Spider {
         Source(String n, String a) { name=n; api=a; }
     }
     private final List<Source> sources = new ArrayList<>();
+    private final Map<String, List<String>> categoryMap = new HashMap<>();
+    private static final String[][] MAIN_CATEGORIES = {{"movie","电影"},{"series","电视剧"},{"anime","动漫"},{"variety","综艺"},{"documentary","纪录片"},{"short","短剧"}};
 
     @Override public void init(Context context, String extend) {
         try {
@@ -48,7 +54,14 @@ public class Fagor extends Spider {
     }
 
     @Override public String homeContent(boolean filter) throws Exception {
-        JSONArray classes=new JSONArray(), list=new JSONArray();
+        JSONArray classes=new JSONArray();
+        JSONObject filters=new JSONObject();
+        categoryMap.clear();
+        for(String[] c:MAIN_CATEGORIES) {
+            classes.put(new JSONObject().put("type_id",c[0]).put("type_name",c[1]));
+            categoryMap.put(c[0],new ArrayList<String>());
+            if(filter) filters.put(c[0], commonFilters());
+        }
         ExecutorService pool=Executors.newFixedThreadPool(8);
         try {
             List<Callable<JSONObject>> tasks=new ArrayList<>();
@@ -62,37 +75,96 @@ public class Fagor extends Spider {
                 if(future.isCancelled()) continue;
                 try {
                     JSONObject data=future.get();
-                    Source s=sources.get(i);
                     JSONArray cls=data.optJSONArray("class");
-                    if(cls!=null) for(int j=0;j<cls.length();j++) {
+                    if(cls==null) continue;
+                    for(int j=0;j<cls.length();j++) {
                         JSONObject item=cls.optJSONObject(j); if(item==null) continue;
-                        JSONObject n=new JSONObject();
                         String tid=item.optString("type_id",item.optString("type_id_1",""));
-                        n.put("type_id",i+"|"+tid);
-                        n.put("type_name",s.name+" · "+item.optString("type_name","分类"));
-                        classes.put(n);
+                        String typeName=item.optString("type_name","");
+                        String target=mapCategory(typeName);
+                        if(target!=null && !tid.isEmpty()) {
+                            String ref=i+"|"+tid;
+                            List<String> refs=categoryMap.get(target);
+                            if(!refs.contains(ref)) refs.add(ref);
+                        }
                     }
-                    appendVideos(list,data.optJSONArray("list"),i,s.name);
                 } catch(Exception ignored) { }
             }
         } finally { pool.shutdownNow(); }
-        return new JSONObject().put("class",classes).put("list",list).toString();
+        JSONObject result=new JSONObject().put("class",classes);
+        if(filter) result.put("filters",filters);
+        return result.toString();
+    }
+
+    private JSONArray commonFilters() throws Exception {
+        JSONArray rows=new JSONArray();
+        rows.put(filter("area","地区",new String[]{"全部","大陆","香港","台湾","美国","韩国","日本","英国","法国","其他"}));
+        rows.put(filter("year","年份",new String[]{"全部","2026","2025","2024","2023","2022","2021","2020","2019","2018","2017","2016","2015","更早"}));
+        rows.put(filter("class","类型",new String[]{"全部","动作","喜剧","爱情","科幻","悬疑","恐怖","剧情","战争","冒险","犯罪","动画"}));
+        return rows;
+    }
+    private JSONObject filter(String key,String name,String[] values) throws Exception {
+        JSONArray arr=new JSONArray();
+        for(String value:values) arr.put(new JSONObject().put("n",value).put("v",value.equals("全部")?"":value));
+        return new JSONObject().put("key",key).put("name",name).put("init","全部").put("value",arr);
+    }
+    private String mapCategory(String name) {
+        String n=name==null?"":name.toLowerCase();
+        if(n.contains("短剧") || n.contains("微短剧")) return "short";
+        if(n.contains("纪录") || n.contains("纪实")) return "documentary";
+        if(n.contains("综艺") || n.contains("真人秀") || n.contains("脱口秀")) return "variety";
+        if(n.contains("动漫") || n.contains("动画") || n.contains("番剧")) return "anime";
+        if(n.contains("电视剧") || n.contains("连续剧") || n.contains("剧集") || n.contains("网剧") || n.contains("国产剧") || n.contains("港台剧") || n.contains("日韩剧") || n.contains("欧美剧")) return "series";
+        if(n.contains("电影") || n.contains("动作") || n.contains("喜剧") || n.contains("爱情") || n.contains("科幻") || n.contains("悬疑") || n.contains("恐怖") || n.contains("剧情片") || n.contains("战争片") || n.contains("犯罪片") || n.contains("冒险片") || n.contains("动画片")) return "movie";
+        return null;
     }
 
     @Override public String homeVideoContent() throws Exception { return new JSONObject().put("list",new JSONArray()).toString(); }
 
     @Override public String categoryContent(String tid,String pg,boolean filter,HashMap<String,String> extend) throws Exception {
+        JSONArray out=new JSONArray();
+        List<String> refs=categoryMap.get(tid);
+        if(refs==null || refs.isEmpty()) return new JSONObject().put("list",out).put("page",pg).put("pagecount",1).toString();
+        ExecutorService pool=Executors.newFixedThreadPool(8);
         try {
-            String[] p=tid.split("\\|",2); int idx=Integer.parseInt(p[0]);
-            if(idx<0 || idx>=sources.size()) return empty();
-            String page=(pg==null || pg.isEmpty())?"1":pg;
-            String url=action(sources.get(idx).api,"ac=list&t="+enc(p.length>1?p[1]:"")+"&pg="+enc(page));
-            JSONObject data=new JSONObject(get(url)); JSONArray out=new JSONArray();
-            appendVideos(out,data.optJSONArray("list"),idx,sources.get(idx).name);
-            JSONObject result=new JSONObject().put("list",out);
-            for(String k:new String[]{"page","pagecount","limit","total"}) if(data.has(k)) result.put(k,data.opt(k));
-            return result.toString();
-        } catch(Exception e) { return empty(); }
+            List<Callable<JSONObject>> tasks=new ArrayList<>();
+            for(String ref:refs) {
+                final String[] p=ref.split("\\|",2);
+                final int idx=Integer.parseInt(p[0]);
+                final String typeId=p.length>1?p[1]:"";
+                tasks.add(() -> {
+                    StringBuilder q=new StringBuilder("ac=list&t=").append(enc(typeId)).append("&pg=").append(enc(pg==null?"1":pg));
+                    if(extend!=null) for(String k:new String[]{"area","year","class","by"}) {
+                        String v=extend.get(k);
+                        if(!TextUtils.isEmpty(v) && !v.equals("全部")) q.append("&").append(k).append("=").append(enc(v));
+                    }
+                    return new JSONObject(get(action(sources.get(idx).api,q.toString())));
+                });
+            }
+            List<Future<JSONObject>> results=pool.invokeAll(tasks,18,TimeUnit.SECONDS);
+            Set<String> seen=new HashSet<>();
+            for(int i=0;i<results.size();i++) {
+                Future<JSONObject> future=results.get(i);
+                if(future.isCancelled()) continue;
+                try {
+                    JSONObject data=future.get();
+                    String ref=refs.get(i); int idx=Integer.parseInt(ref.split("\\|",2)[0]);
+                    JSONArray arr=data.optJSONArray("list");
+                    if(arr==null) continue;
+                    for(int j=0;j<arr.length();j++) {
+                        JSONObject v=arr.optJSONObject(j); if(v==null) continue;
+                        String name=v.optString("vod_name","").trim();
+                        String year=v.optString("vod_year","");
+                        String key=(name+"|"+year).toLowerCase();
+                        if(name.isEmpty() || !seen.add(key)) continue;
+                        JSONObject n=new JSONObject(v.toString());
+                        n.put("vod_id",idx+"|"+v.optString("vod_id",""));
+                        out.put(n);
+                    }
+                } catch(Exception ignored) { }
+            }
+        } finally { pool.shutdownNow(); }
+        return new JSONObject().put("list",out).put("page",pg==null?"1":pg).put("pagecount",9999).put("limit",out.length()).put("total",out.length()).toString();
     }
 
     @Override public String detailContent(List<String> ids) throws Exception {
