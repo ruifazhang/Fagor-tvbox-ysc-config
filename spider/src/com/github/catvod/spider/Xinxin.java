@@ -147,7 +147,7 @@ public class Xinxin extends Spider {
                     for(int j=0;j<list.length();j++) {
                         JSONObject v=list.optJSONObject(j); if(v==null) continue;
                         String name=v.optString("vod_name","").trim();
-                        if(!normalize(name).equals(normalize(p.title))) continue;
+                        if(!isTitleMatch(name,p.title)) continue;
                         int duration=durationSeconds(v);
                         JSONObject full=v;
                         if(duration<0) {
@@ -211,16 +211,38 @@ public class Xinxin extends Spider {
         return new JSONObject().put("parse",0).put("playUrl","").put("url",id).put("header",new JSONObject()).toString();
     }
 
+    private boolean isTitleMatch(String source,String expected) {
+        String a=normalize(source), b=normalize(expected);
+        if(a.equals(b)) return true;
+        // Allow harmless season suffix/prefix differences, but never merge different season numbers.
+        if(a.contains("第一季") && b.contains("第二季") || a.contains("第二季") && b.contains("第一季")) return false;
+        if(a.contains("第三季") && !b.contains("第三季") || b.contains("第三季") && !a.contains("第三季")) return false;
+        return (a.contains(b) || b.contains(a)) && Math.abs(a.length()-b.length())<=4;
+    }
     private int durationSeconds(JSONObject v) {
-        String raw=v.optString("vod_duration",v.optString("duration","")).trim();
-        if(raw.isEmpty()) return -1;
-        try {
-            if(raw.matches("\\d+")) return Integer.parseInt(raw);
-            String[] p=raw.split(":");
-            int total=0;
-            for(String part:p) total=total*60+Integer.parseInt(part);
-            return total;
-        } catch(Exception e) { return -1; }
+        String[] keys={"vod_duration","duration","vod_length","vod_runtime","runtime","vod_remarks","vod_content"};
+        for(String key:keys) {
+            String raw=v.optString(key,"").trim();
+            if(raw.isEmpty()) continue;
+            java.util.regex.Matcher m=java.util.regex.Pattern.compile("(\\d{1,3})\\s*(?:分钟|min|mins|minute)").matcher(raw.toLowerCase());
+            if(m.find()) try { return Integer.parseInt(m.group(1))*60; } catch(Exception ignored) { }
+            m=java.util.regex.Pattern.compile("(\\d{1,2}:\\d{2}(?::\\d{2})?)").matcher(raw);
+            if(m.find()) try {
+                String[] p=m.group(1).split(":"); int total=0;
+                for(String part:p) total=total*60+Integer.parseInt(part);
+                return total;
+            } catch(Exception ignored) { }
+            if(key.equals("vod_duration") || key.equals("duration") || key.equals("vod_length") || key.equals("vod_runtime") || key.equals("runtime")) {
+                try {
+                    if(raw.matches("\\d+")) {
+                        int n=Integer.parseInt(raw);
+                        if(n>=300) return n;
+                        if(n>=5) return n*60;
+                    }
+                } catch(Exception ignored) { }
+            }
+        }
+        return -1;
     }
     private String durationLabel(int seconds) {
         return String.format("%d分钟",Math.max(1,seconds/60));
