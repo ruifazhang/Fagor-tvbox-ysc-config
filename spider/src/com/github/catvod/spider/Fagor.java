@@ -142,7 +142,7 @@ public class Fagor extends Spider {
                 });
             }
             List<Future<JSONObject>> results=pool.invokeAll(tasks,18,TimeUnit.SECONDS);
-            Set<String> seen=new HashSet<>();
+            Map<String,JSONObject> seen=new LinkedHashMap<>();
             for(int i=0;i<results.size();i++) {
                 Future<JSONObject> future=results.get(i);
                 if(future.isCancelled()) continue;
@@ -156,9 +156,18 @@ public class Fagor extends Spider {
                         String name=v.optString("vod_name","").trim();
                         String year=v.optString("vod_year","");
                         String key=(name+"|"+year).toLowerCase();
-                        if(name.isEmpty() || !seen.add(key)) continue;
+                        if(name.isEmpty()) continue;
+                        String sourceId=idx+"|"+v.optString("vod_id","");
+                        JSONObject prior=seen.get(key);
+                        if(prior!=null) {
+                            String old=prior.optString("vod_id","");
+                            if(!old.startsWith("mix|")) old="mix|"+old;
+                            if(!old.contains(sourceId)) prior.put("vod_id",old+";"+sourceId);
+                            continue;
+                        }
                         JSONObject n=new JSONObject(v.toString());
-                        n.put("vod_id",idx+"|"+v.optString("vod_id",""));
+                        n.put("vod_id",sourceId);
+                        seen.put(key,n);
                         out.put(n);
                     }
                 } catch(Exception ignored) { }
@@ -170,18 +179,35 @@ public class Fagor extends Spider {
     @Override public String detailContent(List<String> ids) throws Exception {
         JSONArray out=new JSONArray();
         if(ids==null) return new JSONObject().put("list",out).toString();
-        for(String id:ids) try {
-            String[] p=id.split("\\|",2); int idx=Integer.parseInt(p[0]);
-            if(idx<0 || idx>=sources.size()) continue;
-            String url=action(sources.get(idx).api,"ac=detail&ids="+enc(p.length>1?p[1]:""));
-            JSONObject data=new JSONObject(get(url)); JSONArray arr=data.optJSONArray("list");
-            if(arr!=null) for(int i=0;i<arr.length();i++) {
-                JSONObject item=arr.optJSONObject(i);
-                if(item==null) continue;
-                JSONObject normalized=new JSONObject(item.toString());
-                String originalId=normalized.optString("vod_id",p.length>1?p[1]:"");
-                normalized.put("vod_id",idx+"|"+originalId);
-                out.put(normalized);
+        for(String packed:ids) try {
+            String[] refs=packed.startsWith("mix|")?packed.substring(4).split(";"):new String[]{packed};
+            JSONObject merged=null;
+            StringBuilder playFrom=new StringBuilder(), playUrl=new StringBuilder();
+            for(String ref:refs) try {
+                String[] p=ref.split("\\|",2); int idx=Integer.parseInt(p[0]);
+                if(idx<0 || idx>=sources.size()) continue;
+                String url=action(sources.get(idx).api,"ac=detail&ids="+enc(p.length>1?p[1]:""));
+                JSONObject data=new JSONObject(get(url)); JSONArray arr=data.optJSONArray("list");
+                if(arr==null || arr.length()==0) continue;
+                JSONObject item=arr.optJSONObject(0); if(item==null) continue;
+                if(merged==null) {
+                    merged=new JSONObject(item.toString());
+                    merged.put("vod_id",packed);
+                }
+                String from=item.optString("vod_play_from","");
+                String urls=item.optString("vod_play_url","");
+                if(!from.isEmpty() && !urls.isEmpty()) {
+                    if(playFrom.length()>0) { playFrom.append("$$$"); playUrl.append("$$$"); }
+                    playFrom.append(sources.get(idx).name).append(" · ").append(from.replace("$$$","/"));
+                    playUrl.append(urls);
+                }
+            } catch(Exception ignored) { }
+            if(merged!=null) {
+                if(playFrom.length()>0) {
+                    merged.put("vod_play_from",playFrom.toString());
+                    merged.put("vod_play_url",playUrl.toString());
+                }
+                out.put(merged);
             }
         } catch(Exception ignored) { }
         return new JSONObject().put("list",out).toString();
@@ -221,9 +247,23 @@ public class Fagor extends Spider {
         if(arr==null) return;
         for(int i=0;i<arr.length();i++) {
             JSONObject v=arr.optJSONObject(i); if(v==null) continue;
+            String name=v.optString("vod_name","").trim();
+            String year=v.optString("vod_year","");
+            String key=(name+"|"+year).toLowerCase();
+            String sourceId=idx+"|"+v.optString("vod_id","");
+            JSONObject prior=null;
+            for(int j=0;j<out.length();j++) {
+                JSONObject old=out.optJSONObject(j);
+                if(old!=null && key.equals((old.optString("vod_name","").trim()+"|"+old.optString("vod_year","")).toLowerCase())) { prior=old; break; }
+            }
+            if(prior!=null) {
+                String oldId=prior.optString("vod_id","");
+                if(!oldId.startsWith("mix|")) oldId="mix|"+oldId;
+                if(!oldId.contains(sourceId)) prior.put("vod_id",oldId+";"+sourceId);
+                continue;
+            }
             JSONObject n=new JSONObject(v.toString());
-            String id=v.optString("vod_id","");
-            n.put("vod_id",idx+"|"+id);
+            n.put("vod_id",sourceId);
             if(TextUtils.isEmpty(n.optString("vod_name"))) n.put("vod_name",source);
             out.put(n);
         }
