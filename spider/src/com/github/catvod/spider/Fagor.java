@@ -103,7 +103,14 @@ public class Fagor extends Spider {
             if(idx<0 || idx>=sources.size()) continue;
             String url=action(sources.get(idx).api,"ac=detail&ids="+enc(p.length>1?p[1]:""));
             JSONObject data=new JSONObject(get(url)); JSONArray arr=data.optJSONArray("list");
-            if(arr!=null) for(int i=0;i<arr.length();i++) out.put(arr.getJSONObject(i));
+            if(arr!=null) for(int i=0;i<arr.length();i++) {
+                JSONObject item=arr.optJSONObject(i);
+                if(item==null) continue;
+                JSONObject normalized=new JSONObject(item.toString());
+                String originalId=normalized.optString("vod_id",p.length>1?p[1]:"");
+                normalized.put("vod_id",idx+"|"+originalId);
+                out.put(normalized);
+            }
         } catch(Exception ignored) { }
         return new JSONObject().put("list",out).toString();
     }
