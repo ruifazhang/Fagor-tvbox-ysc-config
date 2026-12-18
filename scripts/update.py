@@ -229,7 +229,7 @@ def customize_source_config(sid, data):
     ]
 
     replacements = {
-        "🐼┃QQ频道：肥猫宝贝┃": "🐼┃发哥精选┃",
+        "🐼┃QQ频道：肥猫宝贝┃": "🐼┃肥猫┃",
     }
 
     for site in data.get("sites", []) or []:
