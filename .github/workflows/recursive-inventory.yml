@@ -1,6 +1,6 @@
 name: Read-only Recursive Resource Inventory
 
-"on":
+on:
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,12 +10,12 @@ name: Read-only Recursive Resource Inventory
       - "config/resource-inventory.json"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   inventory:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 30
     concurrency:
       group: recursive-inventory
       cancel-in-progress: false
@@ -26,8 +26,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install requests
-        run: python -m pip install requests
+      - name: Install dependencies
+        run: python -m pip install requests json5
       - name: Run read-only recursive inventory
         run: python scripts/recursive_inventory.py
       - name: Upload reports
@@ -39,15 +39,3 @@ jobs:
             reports/recursive-sites.csv
             reports/recursive-summary.json
           retention-days: 30
-      - name: Commit reports
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add reports/
-          if git diff --cached --quiet; then
-            echo "No report changes"
-          else
-            git commit -m "report: refresh recursive resource inventory"
-            git pull --rebase origin main
-            git push origin main
-          fi
