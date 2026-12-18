@@ -1,5 +1,5 @@
 {
-  "warningText": "发哥精选·精简版：仅保留已验证可返回影视分类与最新数据的索尼影视采集接口。单源优先，避免重复站点和无效入口。接口可用性会变化。",
+  "warningText": "发哥精选·精简版：仅保留已验证可返回影视分类与最新数据的索尼影视采集接口。单源优先，不堆叠未经验证的站点。",
   "sites": [
     {
       "key": "Fagor-Suoni",
@@ -8,18 +8,7 @@
       "api": "https://suoniapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "categories": [
-        "电影",
-        "电视剧",
-        "综艺",
-        "动漫",
-        "纪录片",
-        "4K电影",
-        "国产动漫",
-        "日韩动漫",
-        "儿童儿歌"
-      ]
+      "filterable": 1
     }
   ]
 }
