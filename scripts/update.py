@@ -363,7 +363,9 @@ def main() -> int:
     raw_base = f"https://raw.githubusercontent.com/{repo}/main/output"
 
     status = {"updated_at": now_str, "repo": repo, "sources": []}
-    subscriptions = []
+    # 馨馨精选是用户维护的独立单仓，固定置顶；不参与第三方源抓取和聚合。
+    xinxin_url = f"{raw_base}/%E9%A6%A8%E9%A6%A8%E7%B2%BE%E9%80%89.json"
+    subscriptions = [{"name": "馨馨精选", "url": xinxin_url}]
     fetched = []  # [(sid, name, data_dict), ...] 用于聚合单仓
 
     ok_count = 0
@@ -433,8 +435,14 @@ def main() -> int:
 
     # 生成多仓订阅文件（影视仓"订阅/多仓"格式）
     sub_path = os.path.join(OUTPUT_DIR, "多仓订阅.json")
+    subscription_data = {"urls": subscriptions}
     with open(sub_path, "w", encoding="utf-8") as f:
-        json.dump({"urls": subscriptions}, f, ensure_ascii=False, indent=2)
+        json.dump(subscription_data, f, ensure_ascii=False, indent=2)
+
+    # 同步生成 all.json 别名，供固定总入口使用；两份内容保持一致。
+    all_path = os.path.join(OUTPUT_DIR, "all.json")
+    with open(all_path, "w", encoding="utf-8") as f:
+        json.dump(subscription_data, f, ensure_ascii=False, indent=2)
 
     # 生成聚合单仓文件（把所有成功源的 sites/lives/parses 合并成一个单仓）
     merged = merge_configs(fetched)
