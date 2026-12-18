@@ -77,7 +77,11 @@
       "儿童内容": 7,
       "4K高清": 32,
       "短剧短视频": 15
-    }
+    },
+    "multiRepoChildEntries": 86,
+    "multiRepoUniqueUrls": 70,
+    "multiRepoSharedUrlGroups": 15,
+    "multiRepoNote": "多仓子入口仅完成URL级盘点；未抓取其远端JSON，不代表内部站点数量或资源内容。"
   },
   "rules": {
     "exactDuplicate": "type+api+ext+jar完全一致，列为强重复候选；仍需保留来源信息以决定优先级。",
@@ -14701,6 +14705,1201 @@
           "name": "有声小说吧",
           "ext": "http://xhztv.top/xhz/js/有声小说吧.js",
           "jar": null
+        }
+      ]
+    }
+  ],
+  "multiRepoSources": [
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 1,
+      "name": "SVIP📚在线",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
+      "normalizedUrl": "gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 2,
+      "name": "备用📚在线",
+      "url": "https://gh.jasonzeng.dev/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
+      "normalizedUrl": "gh.jasonzeng.dev/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 3,
+      "name": "VIP📚在线",
+      "url": "https://jiekou.netlify.app/svip.json",
+      "normalizedUrl": "jiekou.netlify.app/svip.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 4,
+      "name": "小米📚在线",
+      "url": "http://miqk.cc/小米/DEMO.json",
+      "normalizedUrl": "miqk.cc/小米/demo.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 5,
+      "name": "动漫城📚在线",
+      "url": "https://www.yingm.cc/dm/dm.json",
+      "normalizedUrl": "www.yingm.cc/dm/dm.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 6,
+      "name": "喵影视📚在线",
+      "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
+      "normalizedUrl": "bitbucket.org/xduo/duoapi/raw/master/xpg.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 7,
+      "name": "小脑斧📚在线",
+      "url": "https://6492.kstore.space/xnf/xnf.json",
+      "normalizedUrl": "6492.kstore.space/xnf/xnf.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 8,
+      "name": "小虎斑📚在线",
+      "url": "http://hb.小虎斑.site:25252/仅供测试",
+      "normalizedUrl": "hb.小虎斑.site:25252/仅供测试",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 9,
+      "name": "潇洒📚在线",
+      "url": "https://9877.kstore.space/AnotherD/api.json",
+      "normalizedUrl": "9877.kstore.space/anotherd/api.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 10,
+      "name": "肥猫📚在线",
+      "url": "http://肥猫.com",
+      "normalizedUrl": "肥猫.com",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 11,
+      "name": "欧歌📚在线",
+      "url": "https://欧歌.v.nxog.top/m/",
+      "normalizedUrl": "欧歌.v.nxog.top/m",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 12,
+      "name": "乐哥📚在线",
+      "url": "https://乐哥.xyz/TV/Zy.json",
+      "normalizedUrl": "乐哥.xyz/tv/zy.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 13,
+      "name": "老虎📚在线",
+      "url": "http://tv.laohu.cool/tvbox.json",
+      "normalizedUrl": "tv.laohu.cool/tvbox.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 14,
+      "name": "Clun📚在线",
+      "url": "https://clun.top/box.json",
+      "normalizedUrl": "clun.top/box.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 15,
+      "name": "O  K📚在线",
+      "url": "http://ok321.top/ok",
+      "normalizedUrl": "ok321.top/ok",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 16,
+      "name": "俊佬📚在线",
+      "url": "http://home.jundie.top:81/top98.json",
+      "normalizedUrl": "home.jundie.top:81/top98.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 17,
+      "name": "短剧📚在线",
+      "url": "http://74.120.175.78/JK/XYQTVBox/dj.json",
+      "normalizedUrl": "74.120.175.78/jk/xyqtvbox/dj.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 18,
+      "name": "驸马📚在线",
+      "url": "http://fmys.top/fmys.json",
+      "normalizedUrl": "fmys.top/fmys.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 19,
+      "name": "南风📚在线",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+      "normalizedUrl": "gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/tvbox/main/xc.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 20,
+      "name": "二小📚在线",
+      "url": "http://tvbox.王二小放牛娃.top",
+      "normalizedUrl": "tvbox.王二小放牛娃.top",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 21,
+      "name": "毒盒📚在线",
+      "url": "https://xn--8owq8u.com/tv/",
+      "normalizedUrl": "xn--8owq8u.com/tv",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 22,
+      "name": "心魔📚在线",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+      "normalizedUrl": "gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 23,
+      "name": "D佬📚在线",
+      "url": "http://2883.kstore.space/nzk/nzk0722.json",
+      "normalizedUrl": "2883.kstore.space/nzk/nzk0722.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 24,
+      "name": "小马📚在线",
+      "url": "http://szyyds.cn/tv/x.json",
+      "normalizedUrl": "szyyds.cn/tv/x.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 25,
+      "name": "星辰📚在线",
+      "url": "https://fmbox.cc",
+      "normalizedUrl": "fmbox.cc",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 26,
+      "name": "龙伊📚在线",
+      "url": "https://龙伊.top",
+      "normalizedUrl": "龙伊.top",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 27,
+      "name": "寳盒📚在线",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+      "normalizedUrl": "gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 28,
+      "name": "挺好📚在线",
+      "url": "https://ztha.top/TVBox/thdjk.json",
+      "normalizedUrl": "ztha.top/tvbox/thdjk.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 29,
+      "name": "传说📚在线",
+      "url": "https://chuanshuo.77blog.cn/tv.json",
+      "normalizedUrl": "chuanshuo.77blog.cn/tv.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 30,
+      "name": "多多📚在线",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/leevi0709/one/main/jsm.json",
+      "normalizedUrl": "gh-proxy.com/raw.githubusercontent.com/leevi0709/one/main/jsm.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 31,
+      "name": "分享📚在线",
+      "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
+      "normalizedUrl": "hucongrong.web3v.work/风水/fxz/fxz.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 32,
+      "name": "蓝天📚在线",
+      "url": "https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json",
+      "normalizedUrl": "gitee.com/lukei7/lib/raw/luck/%e8%87%aa%e5%bb%ba.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 33,
+      "name": "青龙📚在线",
+      "url": "https://gitee.com/yiwu369/6758/raw/master/%E9%9D%92%E9%BE%99/1.json",
+      "normalizedUrl": "gitee.com/yiwu369/6758/raw/master/%e9%9d%92%e9%be%99/1.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 34,
+      "name": "黄金📚在线",
+      "url": "https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json",
+      "normalizedUrl": "gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 35,
+      "name": "道长📚在线",
+      "url": "https://gitlab.com/duomv/dzhipy/-/raw/main/index.json",
+      "normalizedUrl": "gitlab.com/duomv/dzhipy/-/raw/main/index.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 36,
+      "name": "PG📚在线",
+      "url": "https://cnb.cool/fish2018/pg/-/git/raw/master/jsm.json",
+      "normalizedUrl": "cnb.cool/fish2018/pg/-/git/raw/master/jsm.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 37,
+      "name": "真訫📚在线",
+      "url": "https://cnb.cool/fish2018/zx/-/git/raw/master/FongMi.json",
+      "normalizedUrl": "cnb.cool/fish2018/zx/-/git/raw/master/fongmi.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 38,
+      "name": "琉芸📚在线",
+      "url": "https://git.acwing.com/999/tvbox/-/raw/main/%E5%BD%B1%E8%A7%86.json",
+      "normalizedUrl": "git.acwing.com/999/tvbox/-/raw/main/%e5%bd%b1%e8%a7%86.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 39,
+      "name": "月光📚在线",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json",
+      "normalizedUrl": "gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 40,
+      "name": "雷霆📚在线",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json",
+      "normalizedUrl": "gh-proxy.com/https://raw.githubusercontent.com/n3rddd/n3rd/master/jn/lemj.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 41,
+      "name": "小凯📚在线",
+      "url": "https://jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
+      "normalizedUrl": "jihulab.com/jyqhkd/kd/-/raw/main/kai.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 42,
+      "name": "公子📚在线",
+      "url": "http://xn--b9w.l5.ca/",
+      "normalizedUrl": "xn--b9w.l5.ca",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 43,
+      "name": "短剧📚在线",
+      "url": "http://jiduo.3116598.xyz",
+      "normalizedUrl": "jiduo.3116598.xyz",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 44,
+      "name": "特别📚在线",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yuanwangokk-1/TV-BOX/refs/heads/main/drpys/jsm.json",
+      "normalizedUrl": "gh-proxy.com/raw.githubusercontent.com/yuanwangokk-1/tv-box/refs/heads/main/drpys/jsm.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 45,
+      "name": "蜂蜜📚在线",
+      "url": "https://qu.ax/uanw.json",
+      "normalizedUrl": "qu.ax/uanw.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 46,
+      "name": "传说📚在线",
+      "url": "http://tjf1100.serv00.net/",
+      "normalizedUrl": "tjf1100.serv00.net",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 47,
+      "name": "多多📚在线",
+      "url": "https://yydsys.top/duo",
+      "normalizedUrl": "yydsys.top/duo",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 48,
+      "name": "刺刺📚在线",
+      "url": "https://d.kstore.dev/download/8975/刺刺专用音乐接口.json",
+      "normalizedUrl": "d.kstore.dev/download/8975/刺刺专用音乐接口.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 49,
+      "name": "剧场📚在线",
+      "url": "https://乐哥.xyz/dj.json",
+      "normalizedUrl": "乐哥.xyz/dj.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 50,
+      "name": "听书📚在线",
+      "url": "https://乐哥.xyz/Ting/Tshu.json",
+      "normalizedUrl": "乐哥.xyz/ting/tshu.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 51,
+      "name": "CandyMu📚在线",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "normalizedUrl": "gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 52,
+      "name": "欧歌备用📚在线",
+      "url": "https://xn--biib-rp5imh.v.nxog.top/apitv.php",
+      "normalizedUrl": "xn--biib-rp5imh.v.nxog.top/apitv.php",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 53,
+      "name": "各种网盘📚在线",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/PizazzGY/TVBox/main/api.json",
+      "normalizedUrl": "gh-proxy.com/https://raw.githubusercontent.com/pizazzgy/tvbox/main/api.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "拾光多仓",
+      "parentPath": "output/shiguang.json",
+      "index": 54,
+      "name": "请勿贩卖📚在线",
+      "url": "http://zhangqun1818.serv00.net/zq/api.json",
+      "normalizedUrl": "zhangqun1818.serv00.net/zq/api.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 1,
+      "name": "📛挺好分享",
+      "url": "https://ztha.top/TVBox/thdjk.json",
+      "normalizedUrl": "ztha.top/tvbox/thdjk.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 2,
+      "name": "🍳挺好丨讴歌线路",
+      "url": "http://tv.nxog.top/m",
+      "normalizedUrl": "tv.nxog.top/m",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 3,
+      "name": "🐯小虎斑线路",
+      "url": "http://hb.小虎斑.site:25252/仅供测试",
+      "normalizedUrl": "hb.小虎斑.site:25252/仅供测试",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 4,
+      "name": "🚀One线路",
+      "url": "https://ghproxy.cn/https://raw.githubusercontent.com/leevi0709/one/main/jsm.json",
+      "normalizedUrl": "ghproxy.cn/https://raw.githubusercontent.com/leevi0709/one/main/jsm.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 5,
+      "name": "🚀南风线路",
+      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+      "normalizedUrl": "github.moeyy.xyz/https://raw.githubusercontent.com/yoursmile66/tvbox/main/xc.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 6,
+      "name": "🚀刘伟线路",
+      "url": "https://git.acwing.com/lw0704/66/-/raw/master/jjzx.json",
+      "normalizedUrl": "git.acwing.com/lw0704/66/-/raw/master/jjzx.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 7,
+      "name": "🚀剪影线路",
+      "url": "https://git.acwing.com/lkq0379/zjys/-/raw/main/zjys.json",
+      "normalizedUrl": "git.acwing.com/lkq0379/zjys/-/raw/main/zjys.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 8,
+      "name": "🚀讴歌线路",
+      "url": "http://tv.nxog.top/m/111.php?ou=公众号欧歌",
+      "normalizedUrl": "tv.nxog.top/m/111.php?ou=公众号欧歌",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 9,
+      "name": "🚀小虎斑线",
+      "url": "https://hb.xyyh.online/tvbox",
+      "normalizedUrl": "hb.xyyh.online/tvbox",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 10,
+      "name": "🚀小米线路",
+      "url": "http://www.mpanso.com/小米/DEMO.json",
+      "normalizedUrl": "www.mpanso.com/小米/demo.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 11,
+      "name": "🚀王二小线",
+      "url": "http://tvbox.王二小放牛娃.top",
+      "normalizedUrl": "tvbox.王二小放牛娃.top",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 12,
+      "name": "🚀潇洒专线",
+      "url": "https://9877.kstore.space/AnotherD/api.json",
+      "normalizedUrl": "9877.kstore.space/anotherd/api.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 13,
+      "name": "🚀摸鱼线路",
+      "url": "http://我不是.摸鱼儿.com",
+      "normalizedUrl": "我不是.摸鱼儿.com",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 14,
+      "name": "🚀环宇轩线",
+      "url": "https://6492.kstore.space/xnf/xnf.json",
+      "normalizedUrl": "6492.kstore.space/xnf/xnf.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 15,
+      "name": "🚀小苹果线",
+      "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json",
+      "normalizedUrl": "bitbucket.org/xduo/duoapi/raw/master/xpg.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 16,
+      "name": "🚀驸马线路",
+      "url": "http://fmys.top/fmys.json",
+      "normalizedUrl": "fmys.top/fmys.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 17,
+      "name": "🚀拾光线路",
+      "url": "https://4708.kstore.space/svip/svip.json",
+      "normalizedUrl": "4708.kstore.space/svip/svip.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 18,
+      "name": "🚀宝盒线路",
+      "url": "http://mzjk.top/禁止贩卖",
+      "normalizedUrl": "mzjk.top/禁止贩卖",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 19,
+      "name": "🚀小马线路",
+      "url": "https://szyyds.cn/tv/x.json",
+      "normalizedUrl": "szyyds.cn/tv/x.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 20,
+      "name": "🚀俊佬在线",
+      "url": "http://home.jundie.top:81/top98.json",
+      "normalizedUrl": "home.jundie.top:81/top98.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 21,
+      "name": "🚀分享者线",
+      "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json",
+      "normalizedUrl": "hucongrong.web3v.work/风水/fxz/fxz.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 22,
+      "name": "🚀老刘线路",
+      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/liu673cn/box/main/m.json",
+      "normalizedUrl": "github.moeyy.xyz/https://raw.githubusercontent.com/liu673cn/box/main/m.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 23,
+      "name": "🚀传说线路",
+      "url": "https://chuanshuo.77blog.cn/tv.json",
+      "normalizedUrl": "chuanshuo.77blog.cn/tv.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 24,
+      "name": "🚀蓝天线路",
+      "url": "https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json",
+      "normalizedUrl": "gitee.com/lukei7/lib/raw/luck/%e8%87%aa%e5%bb%ba.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 25,
+      "name": "🚀高天流云",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "normalizedUrl": "gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 26,
+      "name": "🚀俊佬线路",
+      "url": "http://home.jundie.top:81/top98.json",
+      "normalizedUrl": "home.jundie.top:81/top98.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 27,
+      "name": "🚀毒盒线路",
+      "url": "https://xn--8owq8u.com/tv/",
+      "normalizedUrl": "xn--8owq8u.com/tv",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 28,
+      "name": "📛公众号丨挺好分享",
+      "url": "https://zthaa.top/th/api.json",
+      "normalizedUrl": "zthaa.top/th/api.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 29,
+      "name": "🌠公众号丨挺好专享",
+      "url": "https://zthaa.top/thzx/th.json",
+      "normalizedUrl": "zthaa.top/thzx/th.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 30,
+      "name": "🚀青龙影线",
+      "url": "https://gitee.com/yiwu369/6758/raw/master/%E9%9D%92%E9%BE%99/1.json",
+      "normalizedUrl": "gitee.com/yiwu369/6758/raw/master/%e9%9d%92%e9%be%99/1.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 31,
+      "name": "🍨饭硬专线",
+      "url": "http://www.饭太硬.cc/tv",
+      "normalizedUrl": "www.饭太硬.cc/tv",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    },
+    {
+      "parent": "挺好分享多仓",
+      "parentPath": "output/tinghao.json",
+      "index": 32,
+      "name": "🚀短剧大全",
+      "url": "http://74.120.175.78/JK/XYQTVBox/dj.json",
+      "normalizedUrl": "74.120.175.78/jk/xyqtvbox/dj.json",
+      "classification": "多仓子入口",
+      "status": "未递归抓取",
+      "note": "仅确认订阅入口存在；未读取子仓内容。"
+    }
+  ],
+  "multiRepoDuplicateCandidates": [
+    {
+      "candidateId": "M1",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "喵影视📚在线",
+          "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀小苹果线",
+          "url": "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json"
+        }
+      ]
+    },
+    {
+      "candidateId": "M2",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "小脑斧📚在线",
+          "url": "https://6492.kstore.space/xnf/xnf.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀环宇轩线",
+          "url": "https://6492.kstore.space/xnf/xnf.json"
+        }
+      ]
+    },
+    {
+      "candidateId": "M3",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "小虎斑📚在线",
+          "url": "http://hb.小虎斑.site:25252/仅供测试"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🐯小虎斑线路",
+          "url": "http://hb.小虎斑.site:25252/仅供测试"
+        }
+      ]
+    },
+    {
+      "candidateId": "M4",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "潇洒📚在线",
+          "url": "https://9877.kstore.space/AnotherD/api.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀潇洒专线",
+          "url": "https://9877.kstore.space/AnotherD/api.json"
+        }
+      ]
+    },
+    {
+      "candidateId": "M5",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "俊佬📚在线",
+          "url": "http://home.jundie.top:81/top98.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀俊佬在线",
+          "url": "http://home.jundie.top:81/top98.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀俊佬线路",
+          "url": "http://home.jundie.top:81/top98.json"
+        }
+      ]
+    },
+    {
+      "candidateId": "M6",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "短剧📚在线",
+          "url": "http://74.120.175.78/JK/XYQTVBox/dj.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀短剧大全",
+          "url": "http://74.120.175.78/JK/XYQTVBox/dj.json"
+        }
+      ]
+    },
+    {
+      "candidateId": "M7",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "驸马📚在线",
+          "url": "http://fmys.top/fmys.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀驸马线路",
+          "url": "http://fmys.top/fmys.json"
+        }
+      ]
+    },
+    {
+      "candidateId": "M8",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "二小📚在线",
+          "url": "http://tvbox.王二小放牛娃.top"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀王二小线",
+          "url": "http://tvbox.王二小放牛娃.top"
+        }
+      ]
+    },
+    {
+      "candidateId": "M9",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "毒盒📚在线",
+          "url": "https://xn--8owq8u.com/tv/"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀毒盒线路",
+          "url": "https://xn--8owq8u.com/tv/"
+        }
+      ]
+    },
+    {
+      "candidateId": "M10",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "小马📚在线",
+          "url": "http://szyyds.cn/tv/x.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀小马线路",
+          "url": "https://szyyds.cn/tv/x.json"
+        }
+      ]
+    },
+    {
+      "candidateId": "M11",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "挺好📚在线",
+          "url": "https://ztha.top/TVBox/thdjk.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "📛挺好分享",
+          "url": "https://ztha.top/TVBox/thdjk.json"
+        }
+      ]
+    },
+    {
+      "candidateId": "M12",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "传说📚在线",
+          "url": "https://chuanshuo.77blog.cn/tv.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀传说线路",
+          "url": "https://chuanshuo.77blog.cn/tv.json"
+        }
+      ]
+    },
+    {
+      "candidateId": "M13",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "分享📚在线",
+          "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀分享者线",
+          "url": "http://hucongrong.web3v.work/风水/fxz/fxz.json"
+        }
+      ]
+    },
+    {
+      "candidateId": "M14",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "蓝天📚在线",
+          "url": "https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀蓝天线路",
+          "url": "https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json"
+        }
+      ]
+    },
+    {
+      "candidateId": "M15",
+      "reason": "两个多仓配置中存在相同URL",
+      "entries": [
+        {
+          "parent": "拾光多仓",
+          "name": "青龙📚在线",
+          "url": "https://gitee.com/yiwu369/6758/raw/master/%E9%9D%92%E9%BE%99/1.json"
+        },
+        {
+          "parent": "挺好分享多仓",
+          "name": "🚀青龙影线",
+          "url": "https://gitee.com/yiwu369/6758/raw/master/%E9%9D%92%E9%BE%99/1.json"
         }
       ]
     }
