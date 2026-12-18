@@ -3,7 +3,7 @@
 ![配置状态](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FLightconer%2Ftvbox-ysc-config%2Fmain%2Foutput%2Fshield.json)
 ![更新频率](https://img.shields.io/badge/%E6%9B%B4%E6%96%B0-%E6%AF%8F%E5%A4%A9%202%20%E6%AC%A1-blue)
 
-聚合 **肥猫、饭太硬、王二小、老刘备、小马、讴歌（欧歌）、4K小盒子、小盒子单仓、拾光多仓、挺好分享多仓** 等多个影视仓 / TVBox 单仓配置，通过 **GitHub Actions 定时自动更新**，并把结果直接提交回本仓库，供影视仓、TVBox、OK影视等软件随时拉取最新接口。
+聚合 **馨馨精选、肥猫、饭太硬、王二小、老刘备、小马、讴歌（欧歌）、4K小盒子、小盒子单仓、拾光多仓、挺好分享多仓** 等多个影视仓 / TVBox 单仓配置，通过 **GitHub Actions 定时自动更新**，并把结果直接提交回本仓库，供影视仓、TVBox、OK影视等软件随时拉取最新接口。
 
 > 所有配置均来自互联网公开分享，版权归原作者所有；本仓库仅做聚合与镜像，仅供学习交流，请勿商用。
 
@@ -16,7 +16,7 @@
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
-| 发哥精选 | ✅ 成功 | `http://肥猫.net/tv` |
+| 肥猫 | ✅ 成功 | `http://肥猫.net/tv` |
 | 饭太硬 | ❌ 失败 | HTTPConnectionPool(host='www.xn--sss604efuw.xyz', port=80... |
 | 王二小 | ✅ 成功 | `https://d.kstore.dev/download/9280/wex.json` |
 | 老刘备 | ✅ 成功 | `https://raw.liucn.cc/box/m.json` |
@@ -36,7 +36,8 @@ tvbox-ysc-config/
 ├── config/sources.json            # 配置源列表（主地址 + 备用地址），可自行增删改
 ├── scripts/update.py              # 核心更新脚本（下载→校验→合并→落盘→更新状态）
 ├── output/                        # 更新产物（由脚本自动生成并提交）
-│   ├── 多仓订阅.json               # 多仓聚合订阅（推荐，App 内可切换各源）
+│   ├── all.json                    # 固定总入口（馨馨精选置顶）
+│   ├── 多仓订阅.json               # 多仓订阅（与 all.json 同步）
 │   ├── 单仓聚合.json               # 单仓聚合（所有源 sites 合并成一个，开箱即用）
 │   ├── shield.json                # shields.io 状态徽章数据
 │   ├── status.json                # 各源更新状态（机器可读）
@@ -52,12 +53,10 @@ tvbox-ysc-config/
 
 | 类型 | 地址 | 说明 |
 | --- | --- | --- |
-| **多仓订阅（推荐）** | `https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/多仓订阅.json` | App 内可在各源之间切换 |
+| **发哥精选总入口** | `https://tv.ruifazhang.top/all.json` | 馨馨精选置顶，其后为各第三方单仓/多仓 |
 | **单仓聚合** | `https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/单仓聚合.json` | 所有源站点合并成一个，无需切换 |
 | **精选单仓（重建底稿）** | `https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/精选单仓.json` | 现有站点完整复制，供后续筛选整理；暂不替代旧订阅 |
-| **发哥精选（新版）** | `https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/发哥精选.json` | 六大固定分类、跨源聚合与多线路详情；不覆盖原订阅 |
-| **双精选（发哥＋馨馨）** | `https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/双精选.json` | 一个订阅内并列两个独立专区 |
-| **馨馨精选（测试）** | `https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/馨馨精选.json` | 儿童内容白名单、时长门槛独立测试 |
+| **馨馨精选（独立单仓）** | `https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/%E9%A6%A8%E9%A6%A8%E7%B2%BE%E9%80%89.json` | 独立维护儿童分类、白名单和内容排序 |
 | **发哥精选测试** | `https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/发哥精选测试.json` | 独立测试自研 CMS 聚合 Spider，不影响原订阅 |
 | 单仓 · 肥猫 | `https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/feimao.json` | 单独使用某一个源 |
 | 单仓 · 饭太硬 | `https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/fantaiying.json` | |
