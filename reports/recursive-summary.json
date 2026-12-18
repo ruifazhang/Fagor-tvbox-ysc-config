@@ -1,0 +1,16 @@
+{
+  "visitedUrls": 79,
+  "queuedRemaining": 0,
+  "urlSuccess": 21,
+  "urlErrors": 58,
+  "singleConfigs": 21,
+  "multiConfigs": 0,
+  "siteRecords": 1604,
+  "exactDuplicateGroups": 178,
+  "apiDuplicateGroups": 165,
+  "limits": {
+    "maxDepth": 4,
+    "maxUrls": 500
+  },
+  "note": "只读递归抓取；配置重复是候选，不等于内容或播放重复。"
+}
