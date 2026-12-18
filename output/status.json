@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 02:55:54",
+  "updated_at": "2026-12-18 10:00:12",
   "repo": "ruifazhang/Fagor-tvbox-ysc-config",
   "sources": [
     {
       "id": "feimao",
-      "name": "发哥精选",
+      "name": "肥猫",
       "ok": true,
       "used_url": "http://肥猫.net/tv",
       "error": null

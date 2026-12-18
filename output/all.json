@@ -1,0 +1,44 @@
+{
+  "urls": [
+    {
+      "name": "馨馨精选",
+      "url": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/%E9%A6%A8%E9%A6%A8%E7%B2%BE%E9%80%89.json"
+    },
+    {
+      "name": "肥猫",
+      "url": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/feimao.json"
+    },
+    {
+      "name": "王二小",
+      "url": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/wangerxiao.json"
+    },
+    {
+      "name": "老刘备",
+      "url": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/laoliubei.json"
+    },
+    {
+      "name": "小马",
+      "url": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/xiaoma.json"
+    },
+    {
+      "name": "讴歌",
+      "url": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/ouge.json"
+    },
+    {
+      "name": "4K小盒子",
+      "url": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/4k.json"
+    },
+    {
+      "name": "小盒子单仓",
+      "url": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/xiaohezi.json"
+    },
+    {
+      "name": "拾光多仓",
+      "url": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/shiguang.json"
+    },
+    {
+      "name": "挺好分享多仓",
+      "url": "https://raw.githubusercontent.com/ruifazhang/Fagor-tvbox-ysc-config/main/output/tinghao.json"
+    }
+  ]
+}
