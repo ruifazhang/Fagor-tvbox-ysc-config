@@ -364,6 +364,7 @@ def main() -> int:
 
     status = {"updated_at": now_str, "repo": repo, "sources": []}
     # 馨馨精选是用户维护的独立单仓，固定置顶；不参与第三方源抓取和聚合。
+    # 总入口 all.json 与多仓订阅.json 同步生成。
     xinxin_url = f"{raw_base}/%E9%A6%A8%E9%A6%A8%E7%B2%BE%E9%80%89.json"
     subscriptions = [{"name": "馨馨精选", "url": xinxin_url}]
     fetched = []  # [(sid, name, data_dict), ...] 用于聚合单仓
