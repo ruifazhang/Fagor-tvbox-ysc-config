@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INV_PATH = os.path.join(ROOT, "config", "resource-inventory.json")
 OUT_DIR = os.path.join(ROOT, "reports")
 os.makedirs(OUT_DIR, exist_ok=True)
-TIMEOUT, MAX_DEPTH, MAX_URLS = 15, 4, 500
+TIMEOUT, MAX_DEPTH, MAX_URLS = 15, 4, 500  # guarded recursion ceiling
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; FagorInventory/2.0)", "Accept": "application/json,text/plain,*/*"}
 
 def norm_url(url):
