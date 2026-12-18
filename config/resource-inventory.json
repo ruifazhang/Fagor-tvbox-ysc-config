@@ -65,7 +65,19 @@
     "entriesInExactDuplicateGroups": 74,
     "apiDuplicateGroups": 66,
     "entriesInApiDuplicateGroups": 349,
-    "note": "重复分组是静态配置层面的候选，不代表播放内容或可用性已验证。"
+    "note": "重复分组是静态配置层面的候选，不代表播放内容或可用性已验证。 分类为规则初筛建议，不代表已验证资源内容。",
+    "categoryCounts": {
+      "影视综合": 132,
+      "待分类": 237,
+      "网盘搜索": 37,
+      "直播体育": 35,
+      "动漫番剧": 17,
+      "教育科普": 25,
+      "音乐": 19,
+      "儿童内容": 7,
+      "4K高清": 32,
+      "短剧短视频": 15
+    }
   },
   "rules": {
     "exactDuplicate": "type+api+ext+jar完全一致，列为强重复候选；仍需保留来源信息以决定优先级。",
@@ -87,7 +99,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "feimao",
@@ -103,7 +117,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "feimao",
@@ -119,7 +135,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -158,7 +176,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "feimao",
@@ -174,7 +194,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "feimao",
@@ -200,7 +222,9 @@
       "quickSearch": null,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -231,7 +255,9 @@
       "quickSearch": null,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "feimao",
@@ -247,7 +273,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -263,7 +291,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -289,7 +319,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -305,7 +337,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -331,7 +365,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -357,7 +393,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -383,7 +421,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -399,7 +439,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -415,7 +457,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -431,7 +475,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -447,7 +493,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "feimao",
@@ -463,7 +511,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -479,7 +529,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "feimao",
@@ -495,7 +547,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "feimao",
@@ -511,7 +565,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "feimao",
@@ -527,7 +583,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "feimao",
@@ -543,7 +601,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "feimao",
@@ -559,7 +619,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -578,7 +640,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "feimao",
@@ -594,7 +658,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -610,7 +676,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -626,7 +694,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -642,7 +712,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -658,7 +730,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -681,7 +755,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -700,7 +776,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -716,7 +794,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "feimao",
@@ -732,7 +812,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "feimao",
@@ -748,7 +830,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "feimao",
@@ -764,7 +848,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "feimao",
@@ -780,7 +866,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "儿童内容",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -799,7 +887,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -818,7 +908,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -837,7 +929,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -856,7 +950,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "feimao",
@@ -872,7 +968,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -888,7 +986,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -904,7 +1004,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -920,7 +1022,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -936,7 +1040,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "wangerxiao",
@@ -952,7 +1058,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -968,7 +1076,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -984,7 +1094,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1000,7 +1112,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1016,7 +1130,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1032,7 +1148,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1048,7 +1166,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1064,7 +1184,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1080,7 +1202,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1096,7 +1220,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1112,7 +1238,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1128,7 +1256,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1144,7 +1274,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1160,7 +1292,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1176,7 +1310,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1192,7 +1328,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1208,7 +1346,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1224,7 +1364,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1240,7 +1382,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1256,7 +1400,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1272,7 +1418,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1288,7 +1436,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1304,7 +1454,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -1320,7 +1472,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1336,7 +1490,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1352,7 +1508,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1368,7 +1526,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1387,7 +1547,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1406,7 +1568,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1425,7 +1589,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1444,7 +1610,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1463,7 +1631,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1482,7 +1652,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1498,7 +1670,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1514,7 +1688,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1530,7 +1706,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1546,7 +1724,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1562,7 +1742,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "wangerxiao",
@@ -1578,7 +1760,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "wangerxiao",
@@ -1594,7 +1778,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1610,7 +1796,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1626,7 +1814,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1642,7 +1832,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1658,7 +1850,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1674,7 +1868,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1690,7 +1886,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1706,7 +1904,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1722,7 +1922,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1738,7 +1940,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1754,7 +1958,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1770,7 +1976,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1786,7 +1994,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1802,7 +2012,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1818,7 +2030,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1834,7 +2048,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1850,7 +2066,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1866,7 +2084,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "儿童内容",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1882,7 +2102,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "儿童内容",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1898,7 +2120,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "儿童内容",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1914,7 +2138,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1930,7 +2156,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1946,7 +2174,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -1962,7 +2192,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1978,7 +2210,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -1994,7 +2228,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -2010,7 +2246,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -2026,7 +2264,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -2042,7 +2282,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "wangerxiao",
@@ -2058,7 +2300,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "wangerxiao",
@@ -2074,7 +2318,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "wangerxiao",
@@ -2090,7 +2336,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "wangerxiao",
@@ -2106,7 +2354,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "wangerxiao",
@@ -2122,7 +2372,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "wangerxiao",
@@ -2138,7 +2390,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -2154,7 +2408,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -2172,7 +2428,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "wangerxiao",
@@ -2188,7 +2446,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -2204,7 +2464,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -2220,7 +2482,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -2236,7 +2500,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -2254,7 +2520,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -2272,7 +2540,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -2290,7 +2560,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -2308,7 +2580,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -2326,7 +2600,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -2344,7 +2620,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -2362,7 +2640,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "wangerxiao",
@@ -2378,7 +2658,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "wangerxiao",
@@ -2394,7 +2676,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -2410,7 +2694,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -2426,7 +2712,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -2442,7 +2730,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "wangerxiao",
@@ -2458,7 +2748,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2474,7 +2766,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -2490,7 +2784,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2506,7 +2802,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2522,7 +2820,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -2538,7 +2838,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -2554,7 +2856,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -2575,7 +2879,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "laoliubei",
@@ -2591,7 +2897,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2607,7 +2915,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -2626,7 +2936,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -2645,7 +2957,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -2664,7 +2978,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2680,7 +2996,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2696,7 +3014,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2712,7 +3032,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2728,7 +3050,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2744,7 +3068,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2760,7 +3086,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2776,7 +3104,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2792,7 +3122,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2808,7 +3140,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2824,7 +3158,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2840,7 +3176,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2856,7 +3194,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2872,7 +3212,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2888,7 +3230,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2904,7 +3248,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -2920,7 +3266,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -2936,7 +3284,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -2952,7 +3302,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -2968,7 +3320,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -2984,7 +3338,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3000,7 +3356,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3016,7 +3374,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3032,7 +3392,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3048,7 +3410,9 @@
       "quickSearch": null,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3064,7 +3428,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3080,7 +3446,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3096,7 +3464,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3112,7 +3482,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3128,7 +3500,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3144,7 +3518,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3160,7 +3536,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3176,7 +3554,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3192,7 +3572,9 @@
       "quickSearch": null,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -3208,7 +3590,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3224,7 +3608,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -3240,7 +3626,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "laoliubei",
@@ -3256,7 +3644,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3272,7 +3662,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3288,7 +3680,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3304,7 +3698,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3320,7 +3716,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3336,7 +3734,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3352,7 +3752,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3368,7 +3770,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3384,7 +3788,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3400,7 +3806,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -3416,7 +3824,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3435,7 +3845,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -3455,7 +3867,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -3474,7 +3888,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -3493,7 +3909,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -3512,7 +3930,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -3531,7 +3951,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -3550,7 +3972,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -3566,7 +3990,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -3582,7 +4008,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -3598,7 +4026,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -3614,7 +4044,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -3630,7 +4062,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -3649,7 +4083,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3665,7 +4101,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3681,7 +4119,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3697,7 +4137,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3713,7 +4155,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -3729,7 +4173,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3745,7 +4191,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -3761,7 +4209,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3777,7 +4227,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -3793,7 +4245,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -3809,7 +4263,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3825,7 +4281,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3841,7 +4299,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3857,7 +4317,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "laoliubei",
@@ -3873,7 +4335,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3889,7 +4353,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -3905,7 +4371,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3921,7 +4389,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3937,7 +4407,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3953,7 +4425,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -3969,7 +4443,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -3985,7 +4461,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4001,7 +4479,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4017,7 +4497,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4033,7 +4515,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4049,7 +4533,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4065,7 +4551,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4081,7 +4569,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4097,7 +4587,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4113,7 +4605,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4129,7 +4623,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4145,7 +4641,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4161,7 +4659,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4177,7 +4677,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4193,7 +4695,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4209,7 +4713,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4225,7 +4731,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4241,7 +4749,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4262,7 +4772,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4278,7 +4790,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4294,7 +4808,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4310,7 +4826,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4326,7 +4844,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4342,7 +4862,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4358,7 +4880,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4374,7 +4898,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4390,7 +4916,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4406,7 +4934,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4422,7 +4952,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4438,7 +4970,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4454,7 +4988,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4470,7 +5006,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4486,7 +5024,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4502,7 +5042,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4518,7 +5060,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4534,7 +5078,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4550,7 +5096,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4566,7 +5114,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4582,7 +5132,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4598,7 +5150,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4614,7 +5168,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4630,7 +5186,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4646,7 +5204,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4662,7 +5222,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4678,7 +5240,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4694,7 +5258,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4710,7 +5276,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -4726,7 +5294,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "laoliubei",
@@ -4742,7 +5312,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4758,7 +5330,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4774,7 +5348,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4790,7 +5366,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4806,7 +5384,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4822,7 +5402,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4838,7 +5420,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4854,7 +5438,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4870,7 +5456,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4886,7 +5474,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4902,7 +5492,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4918,7 +5510,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4934,7 +5528,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4950,7 +5546,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4966,7 +5564,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -4982,7 +5582,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "laoliubei",
@@ -4998,7 +5600,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5014,7 +5618,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5030,7 +5636,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "laoliubei",
@@ -5046,7 +5654,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5062,7 +5672,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5078,7 +5690,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5094,7 +5708,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5110,7 +5726,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5126,7 +5744,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5142,7 +5762,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5158,7 +5780,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -5174,7 +5798,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5190,7 +5816,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5206,7 +5834,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5222,7 +5852,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -5238,7 +5870,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -5254,7 +5888,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -5270,7 +5906,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -5286,7 +5924,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -5302,7 +5942,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5318,7 +5960,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5334,7 +5978,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5350,7 +5996,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5366,7 +6014,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5382,7 +6032,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5398,7 +6050,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -5414,7 +6068,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -5430,7 +6086,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5446,7 +6104,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5462,7 +6122,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -5478,7 +6140,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5494,7 +6158,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -5510,7 +6176,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5526,7 +6194,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -5542,7 +6212,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5558,7 +6230,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -5574,7 +6248,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5590,7 +6266,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5606,7 +6284,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5622,7 +6302,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5638,7 +6320,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5658,7 +6342,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5677,7 +6363,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5693,7 +6381,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5709,7 +6399,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5725,7 +6417,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5741,7 +6435,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5757,7 +6453,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "儿童内容",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5773,7 +6471,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5789,7 +6489,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5805,7 +6507,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5821,7 +6525,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5837,7 +6543,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5853,7 +6561,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5869,7 +6579,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5885,7 +6597,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5901,7 +6615,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5917,7 +6633,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "儿童内容",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5933,7 +6651,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5949,7 +6669,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5965,7 +6687,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -5981,7 +6705,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -5997,7 +6723,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -6013,7 +6741,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -6029,7 +6759,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -6045,7 +6777,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -6061,7 +6795,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -6077,7 +6813,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -6093,7 +6831,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -6109,7 +6849,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -6125,7 +6867,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "laoliubei",
@@ -6141,7 +6885,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -6157,7 +6903,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "laoliubei",
@@ -6173,7 +6921,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -6189,7 +6939,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -6205,7 +6957,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -6221,7 +6975,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "laoliubei",
@@ -6273,7 +7029,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "laoliubei",
@@ -6289,7 +7047,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6305,7 +7065,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6323,7 +7085,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "xiaoma",
@@ -6339,7 +7103,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6357,7 +7123,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6373,7 +7141,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6389,7 +7159,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6405,7 +7177,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6421,7 +7195,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6437,7 +7213,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6453,7 +7231,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6469,7 +7249,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6485,7 +7267,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6501,7 +7285,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6517,7 +7303,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6533,7 +7321,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6549,7 +7339,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6565,7 +7357,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6581,7 +7375,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6597,7 +7393,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6615,7 +7413,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "xiaoma",
@@ -6631,7 +7431,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6647,7 +7449,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6663,7 +7467,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "儿童内容",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6681,7 +7487,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6699,7 +7507,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6717,7 +7527,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6735,7 +7547,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6754,7 +7568,9 @@
       "quickSearch": null,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6770,7 +7586,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6786,7 +7604,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6802,7 +7622,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6818,7 +7640,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaoma",
@@ -6834,7 +7658,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "xiaoma",
@@ -6850,7 +7676,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6866,7 +7694,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6882,7 +7712,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6898,7 +7730,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6914,7 +7748,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6930,7 +7766,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6946,7 +7784,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6962,7 +7802,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6978,7 +7820,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -6994,7 +7838,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -7010,7 +7856,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -7026,7 +7874,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -7042,7 +7892,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -7058,7 +7910,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -7074,7 +7928,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -7090,7 +7946,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -7106,7 +7964,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -7122,7 +7982,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -7138,7 +8000,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -7154,7 +8018,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaoma",
@@ -7176,7 +8042,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -7192,7 +8060,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -7208,7 +8078,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "xiaoma",
@@ -7224,7 +8096,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "xiaoma",
@@ -7242,7 +8116,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaoma",
@@ -7260,7 +8136,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -7278,7 +8156,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaoma",
@@ -7294,7 +8174,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaoma",
@@ -7310,7 +8192,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "ouge",
@@ -7326,7 +8210,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "ouge",
@@ -7342,7 +8228,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "ouge",
@@ -7358,7 +8246,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "ouge",
@@ -7374,7 +8264,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "ouge",
@@ -7399,7 +8291,9 @@
       "quickSearch": null,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "ouge",
@@ -7424,7 +8318,9 @@
       "quickSearch": null,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "ouge",
@@ -7444,7 +8340,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "ouge",
@@ -7464,7 +8362,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "ouge",
@@ -7480,7 +8380,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "ouge",
@@ -7496,7 +8398,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "ouge",
@@ -7512,7 +8416,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "ouge",
@@ -7528,7 +8434,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -7544,7 +8452,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "4k",
@@ -7560,7 +8470,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -7576,7 +8488,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "4k",
@@ -7592,7 +8506,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "4k",
@@ -7608,7 +8524,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "4k",
@@ -7624,7 +8542,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "4k",
@@ -7640,7 +8560,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7656,7 +8578,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7672,7 +8596,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "4k",
@@ -7688,7 +8614,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "4k",
@@ -7704,7 +8632,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7720,7 +8650,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7736,7 +8668,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7752,7 +8686,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -7768,7 +8704,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -7784,7 +8722,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7800,7 +8740,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7828,7 +8770,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "4k",
@@ -7844,7 +8788,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -7860,7 +8806,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7876,7 +8824,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7892,7 +8842,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7908,7 +8860,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7924,7 +8878,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "4k",
@@ -7940,7 +8896,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7956,7 +8914,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7972,7 +8932,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -7988,7 +8950,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "4k",
@@ -8004,7 +8968,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -8020,7 +8986,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -8036,7 +9004,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -8052,7 +9022,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -8068,7 +9040,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -8084,7 +9058,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -8100,7 +9076,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -8116,7 +9094,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -8132,7 +9112,9 @@
       "quickSearch": null,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "4k",
@@ -8148,7 +9130,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "4k",
@@ -8164,7 +9148,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "4k",
@@ -8180,7 +9166,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -8196,7 +9184,9 @@
       "quickSearch": 0,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -8212,7 +9202,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "4k",
@@ -8228,7 +9220,9 @@
       "quickSearch": null,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "4k",
@@ -8244,7 +9238,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "4K高清",
+      "classificationBasis": "名称关键词命中，需核实是否为独立高清资源"
     },
     {
       "sourceId": "4k",
@@ -8260,7 +9256,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -8276,7 +9274,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -8292,7 +9292,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "4k",
@@ -8308,7 +9310,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "4k",
@@ -8324,7 +9328,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "4k",
@@ -8340,7 +9346,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "4k",
@@ -8356,7 +9364,9 @@
       "quickSearch": 1,
       "filterable": null,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "4k",
@@ -8372,7 +9382,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "4k",
@@ -8388,7 +9400,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8404,7 +9418,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8420,7 +9436,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8436,7 +9454,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8452,7 +9472,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8468,7 +9490,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8484,7 +9508,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8500,7 +9526,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8516,7 +9544,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8532,7 +9562,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8548,7 +9580,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8564,7 +9598,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8580,7 +9616,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8596,7 +9634,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8612,7 +9652,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8628,7 +9670,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8644,7 +9688,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8660,7 +9706,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8676,7 +9724,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8692,7 +9742,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8708,7 +9760,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaohezi",
@@ -8724,7 +9778,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaohezi",
@@ -8740,7 +9796,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "动漫番剧",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaohezi",
@@ -8756,7 +9814,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8772,7 +9832,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaohezi",
@@ -8788,7 +9850,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "xiaohezi",
@@ -8804,7 +9868,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "xiaohezi",
@@ -8820,7 +9886,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "教育科普",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaohezi",
@@ -8836,7 +9904,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8852,7 +9922,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8868,7 +9940,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "xiaohezi",
@@ -8884,7 +9958,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8900,7 +9976,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "网盘搜索",
+      "classificationBasis": "名称关键词命中，需人工核实功能"
     },
     {
       "sourceId": "xiaohezi",
@@ -8916,7 +9994,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8932,7 +10012,9 @@
       "quickSearch": 1,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "影视综合",
+      "classificationBasis": "API或名称指向影视点播，需验证实际内容"
     },
     {
       "sourceId": "xiaohezi",
@@ -8948,7 +10030,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8964,7 +10048,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8980,7 +10066,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -8996,7 +10084,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -9023,7 +10113,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -9039,7 +10131,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -9080,7 +10174,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -9096,7 +10192,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "xiaohezi",
@@ -9112,7 +10210,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "xiaohezi",
@@ -9128,7 +10228,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -9144,7 +10246,9 @@
       "quickSearch": 0,
       "filterable": 0,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "直播体育",
+      "classificationBasis": "名称关键词命中，需人工核实频道"
     },
     {
       "sourceId": "xiaohezi",
@@ -9172,7 +10276,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "短剧短视频",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaohezi",
@@ -9199,7 +10305,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "音乐",
+      "classificationBasis": "名称关键词命中，需人工核实内容"
     },
     {
       "sourceId": "xiaohezi",
@@ -9215,7 +10323,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -9231,7 +10341,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -9247,7 +10359,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -9263,7 +10377,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -9279,7 +10395,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -9295,7 +10413,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xiaohezi",
@@ -9311,7 +10431,9 @@
       "quickSearch": 0,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     },
     {
       "sourceId": "xinxin",
@@ -9327,7 +10449,9 @@
       "quickSearch": 1,
       "filterable": 1,
       "categories": [],
-      "reviewStatus": "待盘点"
+      "reviewStatus": "待盘点",
+      "suggestedCategory": "待分类",
+      "classificationBasis": "名称/API信息不足，需人工查看"
     }
   ],
   "exactDuplicateCandidates": [
