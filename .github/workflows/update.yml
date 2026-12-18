@@ -53,6 +53,8 @@ jobs:
             echo "::notice::没有内容变化，跳过提交"
           else
             git commit -m "chore: 自动更新影视仓配置 $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
+            # 合并运行期间可能产生的远端提交，避免 non-fast-forward push rejected。
+            git pull --rebase origin main
             git push origin main
             echo "::notice::配置已更新并推送到 main 分支"
           fi
