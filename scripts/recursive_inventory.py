@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""只读递归盘点公开 TVBox/影视仓订阅，不修改原始配置和正式入口。"""
+"""只读递归盘点公开 TVBox/影视仓订阅，不修改原始配置和正式入口。\n由 GitHub Actions 独立运行并生成 CSV/JSON 报告。"""
 import csv, json, os, re, time, urllib.parse
 from collections import defaultdict
 import requests
