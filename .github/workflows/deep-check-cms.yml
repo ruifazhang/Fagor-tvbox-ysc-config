@@ -1,0 +1,32 @@
+name: Deep Check All CMS Sources
+
+on:
+  push:
+    paths:
+      - 'scripts/check_all_cms_deep.py'
+      - 'config/resource-inventory.json'
+      - '.github/workflows/deep-check-cms.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deep-check-cms
+  cancel-in-progress: false
+
+jobs:
+  deep-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run API, detail and media URL diagnostics
+        run: python3 scripts/check_all_cms_deep.py
+      - name: Upload diagnostic report
+        uses: actions/upload-artifact@v4
+        with:
+          name: cms-deep-status
+          path: output/cms-deep-status.json
+          if-no-files-found: error
+          retention-days: 30
